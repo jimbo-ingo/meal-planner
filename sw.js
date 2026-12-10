@@ -1,5 +1,5 @@
 // Offline support: cache the app's own files so it opens without a connection.
-const CACHE = 'tonight-v1';
+const CACHE = 'tonight-v2';
 const FILES = [
   './', './index.html', './styles.css', './app.js', './data.js', './manifest.webmanifest',
   './icons/icon.svg', './icons/icon-180.png', './icons/icon-192.png', './icons/icon-512.png'

@@ -4,12 +4,17 @@ A small web app for planning the week's dinners, shopping once, and cooking toni
 
 ## What it does
 
-- **Today:** tonight's dinner, when to start cooking (worked back from your dinner time) on a simple timeline, a reminder when something needs doing early (like thawing), and the week at a glance.
-- **Week:** a dinner for each night. Tap a day to change it, fill open nights, shuffle, or plan next week.
-- **Groceries:** one list built from the next 7 days of dinners, grouped by aisle, with the meal each item is for. Pantry staples sit in their own section.
-- **Cook:** one step at a time with working timers, an "Up next" card, "Do now" tips so prep happens before the heat goes on, and a Keep screen on switch.
+It runs the family's 3-week rotation (Mince & Mexican, Italian veg, Spiced chicken), brought over from the Family Meal Plan page in the Report repo. Week 1 started on Sunday 29 November 2026 and the cycle repeats from there.
 
-Your plan and ticked items are saved on your phone. Nothing is sent anywhere.
+- **Today:** tonight's dinner from the rotation, when to start cooking (worked back from your dinner time), reminders from the prep list on the right day (like "Friday morning: move the bolognese to the fridge"), a Sunday prep reminder, the ingredients, and the week at a glance.
+- **Week:** Sunday to Saturday. Tap a night to swap in any recipe from the rotation, leftovers, eat out or nothing. Swaps only change that night, and one tap puts the week back to the rotation.
+- **Prep:** the Sunday prep checklist for each week, plus the freezer tracker.
+- **Shop:** each week's shopping list by aisle. Tick things off, then copy what's left for Coles or Woolworths.
+- **Cook:** the recipe's method one step at a time, with timers taken from the step ("5–6 minutes" sets a 5-minute timer), an "Up next" card, "Do now" tips when the next step needs the oven, grill or a pot of boiling water, the ingredients, and a Keep screen on switch.
+
+Prep and Shop open on the week you're getting ready for: the coming Sunday's week, or this week if it's Sunday.
+
+Your swaps and ticks are saved on your phone. Nothing is sent anywhere.
 
 ## Run it
 
@@ -24,13 +29,13 @@ Open the link in Safari, tap Share, then **Add to Home Screen**. It opens full s
 
 Keep screen on uses the browser's Wake Lock feature, so it needs a recent version of iOS. On browsers without it, the switch says it isn't supported.
 
-## Change the recipes
+## Change the meals
 
-Recipes live in `data.js`. Each one lists its ingredients (with an aisle) and its steps. Write steps prep-first: step 1 gets everything ready, and each step's `heads` line says what to start now so the next step goes smoothly. `STARTER_WEEK` sets the plan for the first week the app is opened.
+Everything lives in `data.js`, in the same shape as the original page: `WEEKS` holds each week's theme, Sunday prep list, shopping list and seven days. Each day has the meal, time, serves, ingredients, method and an optional tip and source link. A day with `eatout: true` is a night off. Prep lines that start with a day and time, like "Wednesday night: …", also show up as reminders on Today that day. `FREEZER` lists what's in the freezer.
 
 ## Files
 
 - `index.html`, `styles.css`, `app.js`: the app
-- `data.js`: recipes and the starter week
+- `data.js`: the 3-week rotation, recipes, prep, shopping lists and freezer
 - `manifest.webmanifest`, `sw.js`: home-screen install and offline support
 - `icons/`: the app icon (`icon.svg` is the source; the PNGs are made from it)
