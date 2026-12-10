@@ -22,7 +22,7 @@ It's plain HTML, CSS and JavaScript with no build step.
 
 Open the link in Safari, tap Share, then **Add to Home Screen**. It opens full screen with its own icon and works offline once it has loaded.
 
-Keep screen on uses the browser's Wake Lock feature, which needs iOS 18.4 or later.
+Keep screen on uses the browser's Wake Lock feature, so it needs a recent version of iOS. On browsers without it, the switch says it isn't supported.
 
 ## Change the recipes
 
