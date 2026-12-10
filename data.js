@@ -10,7 +10,7 @@ var WEEKS = [
     prepTitle: "Sunday prep — Week 1",
     prepIntro: "About 60 minutes, once. It sets up the Big Mac bowls, nachos and enchiladas: mince for two meals, potatoes for two meals, cheese for the week, the burger sauce and two spice mixes.",
     prep: [
-      "Heat the oven to 200°C. Dice 1.4 kg potatoes into 2 cm cubes and toss with double the Big Mac bowl potato seasoning. Spread over two lined trays and roast 40–45 minutes — half for tonight, half for Monday.",
+      "Heat the oven to 200°C fan (220°C conventional). Dice 1.4 kg potatoes into 2 cm cubes and toss with double the Big Mac bowl potato seasoning. Spread over two lined trays and roast 40–45 minutes, turning once and swapping the trays halfway — half for tonight, half for Monday.",
       "Food processor: pulse 2 brown onions until finely diced. Switch to the grating disc and grate a 1 kg block of tasty cheese for the whole week. Store it in a container.",
       "Brown the onion and 750 g beef mince in a large pan for 5–6 minutes. Scoop one-third into a container, unseasoned, for Wednesday's nachos. Add the Big Mac seasoning to the rest and cook 1 more minute. Cool both and refrigerate.",
       "Mix the burger sauce and refrigerate it (it keeps 3 days).",
@@ -88,7 +88,7 @@ var WEEKS = [
         method: [
           "Mix everything except the salmon.",
           "Put the salmon skin-side down in a roasting tin and spoon the mixture over.",
-          "Bake at 200°C for 12–15 minutes. Put it in when the potatoes have about 15 minutes left (the potatoes roast in Sunday prep).",
+          "Bake at 200°C fan (220°C conventional) for 12 minutes, then switch to the grill on high for 3 minutes until caramelised. Put it in when the potatoes have about 15 minutes left (the potatoes roast in Sunday prep).",
           "Serve with lemon, parsley, potatoes and greens."
         ] },
       { day: "Mon", meal: "Big Mac bowls", time: "15 min", serves: "4",
@@ -114,7 +114,7 @@ var WEEKS = [
           "½ cup sliced gherkins"
         ],
         method: [
-          "Re-crisp the potatoes on a tray at 200°C for 10–15 minutes.",
+          "Re-crisp the potatoes on a tray at 200°C fan (220°C conventional) for 10–15 minutes.",
           "Reheat the beef in a pan or the microwave until piping hot.",
           "Layer potatoes, beef and cheese in bowls, then lettuce, gherkins and sauce."
         ],
@@ -193,12 +193,12 @@ var WEEKS = [
           "1 small avocado, juice of ½ lime, salt and pepper"
         ],
         method: [
-          "Mix the onion with the sugar, vinegar and water and leave it to pickle. Heat the oven to 180°C.",
+          "Mix the onion with the sugar, vinegar and water and leave it to pickle. Heat the oven to 180°C fan (200°C conventional).",
           "Coat the chicken in half the seasoning. Cook it in the oil in a lidded pan over medium heat for 5–6 minutes a side, adding the water halfway. Rest, then shred.",
           "In the same pan, cook the onion and garlic for 2–3 minutes. Add the vinegar for 30 seconds, then the passata, water, sugar and the rest of the seasoning. Simmer 2 minutes.",
           "Mix the chicken with 125 g of the sauce, the corn and half the cheese.",
           "Spread 125 g of sauce in a large baking dish. Roll about ½ cup of filling in each tortilla and lay them seam-side down.",
-          "Spoon over the rest of the sauce, scatter the remaining cheese and bake about 10 minutes until bubbling. If assembled ahead, bake covered for 15 minutes, then uncovered for 10.",
+          "Spoon over the rest of the sauce, scatter the remaining cheese and bake about 10 minutes until bubbling. If assembled ahead, bake covered for 15 minutes, then uncovered for 10, at the same temperature.",
           "Top with the avocado, pickled onion and coriander."
         ],
         tip: "50 minutes, or about 25 minutes if assembled Wednesday night (see Sunday prep)." },
@@ -236,7 +236,7 @@ var WEEKS = [
           "Stir in the garlic, herbs and remaining salt for 1 minute, then the tomato paste and the flour.",
           "Add the stock, wine, Worcestershire and pepper. Simmer covered for 10 minutes, then uncovered for 10 minutes until it is a thick gravy. Stir in the peas and tip into a 1.5 litre baking dish.",
           "Meanwhile, boil the potatoes in salted water for 15–20 minutes until tender. Drain, steam dry, then mash with the butter, milk, salt and cheese.",
-          "Heat the oven to 180°C. Spread the mash over the filling and rough up the top. Spray with oil and sprinkle with parmesan.",
+          "Heat the oven to 180°C fan (200°C conventional). Spread the mash over the filling and rough up the top. Spray with oil and sprinkle with parmesan.",
           "Bake 30 minutes until golden and bubbling at the edges. Rest 10 minutes and serve with broccolini."
         ] }
     ]
@@ -244,12 +244,13 @@ var WEEKS = [
   {
     label: "Week 2", theme: "Italian veg",
     prepTitle: "Sunday prep — Week 2",
-    prepIntro: "About 75 minutes, including the lasagna. One food-processor vegetable base makes both the lasagna and a double batch of bolognese — that covers Sunday, Monday, Wednesday and Week 3's Saturday.",
+    prepIntro: "About 75 minutes, including the lasagna. One food-processor session preps the vegetables for both the lasagna and a double batch of Simple Home Edit's hidden veggie bolognese — that covers Sunday, Monday, Wednesday and Week 3's Saturday.",
     prep: [
-      "Food processor: pulse 6 large carrots, 2 red capsicums, 2 zucchini and 2 brown onions in batches until finely chopped, not puréed. Split into two equal piles.",
-      "Make the lasagna with one pile and put it in the oven.",
-      "While it bakes, make the bolognese with the other pile.",
-      "Cool the bolognese, then put half in the fridge for Monday and half in a labelled container in the freezer for Week 3's Saturday.",
+      "Food processor, lasagna veg: pulse 3 large carrots, 1 red capsicum, 1 medium zucchini and 1 brown onion until finely chopped, not puréed.",
+      "Food processor, bolognese veg: finely chop 2 large onions, 2 celery stalks and 400 g mushrooms. Switch to the grating disc and grate 4 peeled carrots and 2 large peeled zucchini. Keep in one bowl.",
+      "Make the lasagna and put it in the oven.",
+      "While it bakes, make the double batch of bolognese (Monday's recipe).",
+      "Cool the bolognese, take out the bay leaves, then put half in the fridge for Monday and half in a labelled container in the freezer for Week 3's Saturday.",
       "Monday night (optional): mix the drunken noodle sauce and slice the chicken and vegetables for Tuesday.",
       "Wednesday night: put the tenderloins in the Nando's marinade for Thursday."
     ],
@@ -260,10 +261,11 @@ var WEEKS = [
         "Chicken tenderloins — 900 g"
       ]},
       { group: "Fruit and veg", items: [
-        "Large carrots — 9",
-        "Red capsicums — 3",
-        "Zucchini — 2 medium",
-        "Brown onions — 3",
+        "Carrots — 9 (3 large for the lasagna)",
+        "Red capsicums — 2",
+        "Zucchini — 1 medium and 2 large",
+        "Brown onions — 4 (2 large)",
+        "Celery — 2 stalks",
         "Garlic — 1 bulb",
         "Baby spinach — 2 × 120 g bags",
         "Basil — 1 bunch",
@@ -276,7 +278,7 @@ var WEEKS = [
         "Cos lettuce — 1",
         "Avocado — 1",
         "Mixed salad leaves — 1 bag",
-        "Mushrooms — 100 g"
+        "Mushrooms, Swiss brown — 500 g"
       ]},
       { group: "Dairy and eggs", items: [
         "Low-fat cottage cheese — 500 g",
@@ -286,11 +288,10 @@ var WEEKS = [
       ]},
       { group: "Pantry and bread", items: [
         "Diced tomatoes — 2 × 400 g cans",
-        "Crushed tomatoes — 2 × 400 g cans",
-        "Tomato passata — 1 bottle",
+        "Tomato passata — 3 × 700 g jars (2 for the bolognese, a little for Saturday's pizzas)",
         "Instant lasagne sheets — 1 pack (9 needed)",
         "Wholemeal spaghetti — 500 g",
-        "Salt-reduced beef stock — 250 ml",
+        "Beef stock — 1 litre",
         "Dried wide rice noodles — 200 g",
         "Oyster sauce",
         "Dark soy sauce",
@@ -300,7 +301,7 @@ var WEEKS = [
         "Wholemeal wraps — 8",
         "Wholemeal Lebanese bread — 4",
         "Pineapple pieces — 1 small can",
-        "Check stock: light soy sauce, sesame oil, brown sugar, mayonnaise, tomato paste, dried Italian herbs, dried oregano",
+        "Check stock: light soy sauce, sesame oil, brown sugar, caster sugar, bay leaves (4), mayonnaise, tomato paste, dried oregano",
         "Optional: olives, chilli oil, Nando's hot sauce, roasted peanuts"
       ]}
     ],
@@ -310,7 +311,7 @@ var WEEKS = [
         ingredients: [
           { h: "Vegetables" },
           "2 tbsp olive oil",
-          "Half the vegetable base (3 large carrots, 1 red capsicum, 1 medium zucchini, 1 brown onion)",
+          "The lasagna veg from Sunday prep (3 large carrots, 1 red capsicum, 1 medium zucchini, 1 brown onion)",
           "¼ tsp salt",
           "150 g baby spinach",
           { h: "Tomato sauce" },
@@ -327,32 +328,42 @@ var WEEKS = [
           "A 23 cm square baking dish"
         ],
         method: [
-          "Heat the oven to 200°C. Cook the vegetables and salt in the oil for 8–12 minutes until golden. Add the spinach a handful at a time until wilted.",
+          "Heat the oven to 200°C fan (220°C conventional). Cook the vegetables and salt in the oil for 8–12 minutes until golden. Add the spinach a handful at a time until wilted.",
           "Drain the tomatoes briefly, then pulse in the food processor with the basil, oil, garlic and salt until spreadable. You should have just over 2 cups.",
           "Blend half the cottage cheese until smooth and tip into a bowl with the rest. Pulse the cooked vegetables a few times until fine, then stir them into the cheese. Season.",
           "Layer: ½ cup sauce, 3 sheets, half the filling, ¾ cup sauce, ½ cup mozzarella. Then 3 sheets, the rest of the filling, ½ cup mozzarella. Finish with 3 sheets, ¾ cup sauce and 1 cup mozzarella. Break sheets to fit the dish.",
           "Cover with baking paper or foil, keeping it off the cheese, and bake 18 minutes. Uncover, turn the dish around and bake 10–15 minutes more until spotty brown.",
           "Rest 15–20 minutes before slicing. Serve with basil."
         ] },
-      { day: "Mon", meal: "Hidden-veg spaghetti bolognese", time: "15 min tonight", serves: "4 (double batch: 2 dinners)",
+      { day: "Mon", meal: "Hidden veggie bolognese", time: "15 min tonight", serves: "4 (double batch: 2 dinners)",
+        source: SHE + "hidden-veggie-bolognese/",
         ingredients: [
-          "2 tbsp olive oil",
-          "Half the vegetable base (3 carrots, 1 capsicum, 1 zucchini, 1 onion)",
-          "3 garlic cloves, crushed",
+          { h: "Double batch, made in Sunday prep" },
+          "4 tbsp extra-virgin olive oil",
+          "The bolognese veg from Sunday prep: 2 large onions, 2 celery stalks and 400 g mushrooms (finely chopped), 4 carrots and 2 large zucchini (peeled and grated)",
+          "1 tsp sea salt flakes, plus extra to taste",
+          "2 tsp minced garlic",
           "1 kg lean beef mince",
-          "3 tbsp tomato paste",
-          "2 × 400 g cans crushed tomatoes",
-          "250 ml salt-reduced beef stock",
-          "2 tsp dried Italian herbs, 1 tsp salt flakes, pepper",
-          "Per dinner: 300 g wholemeal spaghetti and grated parmesan"
+          "4 tbsp tomato paste",
+          "2 × 700 g jars passata",
+          "1 litre beef stock",
+          "4 bay leaves",
+          "2 tsp caster sugar",
+          "Pepper",
+          { h: "Each dinner" },
+          "300 g wholemeal spaghetti (or fettuccine)",
+          "50 g grated parmesan"
         ],
         method: [
-          "Cook the vegetable base in the oil in a large pot for 8–10 minutes until soft. Add the garlic for 1 minute.",
-          "Add the mince and brown it for 6–8 minutes, breaking it up.",
-          "Stir in the tomato paste for 1 minute, then add the tomatoes, stock, herbs, salt and pepper.",
-          "Simmer partly covered for 30 minutes, stirring now and then.",
-          "Monday: cook the spaghetti, reheat the sauce until piping hot, and serve with parmesan. The other half is already in the freezer for Week 3 Saturday."
-        ] },
+          "Heat the oil in a large, heavy pot over medium-high heat. Cook the onion for 1–2 minutes until it starts to soften.",
+          "Add the celery, carrot, zucchini and the salt. Cook, stirring, for 4–5 minutes until soft but not browned.",
+          "Add the mushrooms and garlic and cook for 2–3 minutes until the mushrooms soften.",
+          "Add the mince and brown it for 3–5 minutes, breaking it up.",
+          "Stir in the tomato paste, then the passata, stock, bay leaves, sugar and some pepper. Bring to a simmer.",
+          "Turn the heat to medium-low, set the lid ajar and simmer 25–30 minutes, stirring now and then. A double batch can take 10–15 minutes longer to thicken. Take out the bay leaves.",
+          "Monday: cook the spaghetti, reheat half the sauce until piping hot, toss the pasta through it and serve with parmesan. The other half is already in the freezer for Week 3 Saturday."
+        ],
+        tip: "Simple Home Edit's recipe serves 6. This is a double batch, so it covers two family dinners." },
       { day: "Tue", meal: "Drunken noodles", time: "About 30 min", serves: "4",
         source: SHE + "drunken-noodles/",
         ingredients: [
@@ -495,7 +506,7 @@ var WEEKS = [
         "Light coconut milk — 2 × 400 ml cans",
         "Fresh lasagne sheets — 250 g",
         "Wholemeal couscous — 300 g",
-        "Basmati rice — 400 g",
+        "Basmati rice — 600 g",
         "Flat rice noodles — 250 g",
         "Natural peanut butter",
         "Red curry paste",
@@ -543,10 +554,10 @@ var WEEKS = [
           "1 red capsicum, diced",
           "120 g baby spinach",
           "Juice of ½ lime, salt",
-          "To serve: 2 cups (400 g) basmati rice, Greek yoghurt, coriander; chilli (optional)"
+          "To serve: 3 cups (600 g) basmati rice, Greek yoghurt, coriander; chilli (optional)"
         ],
         method: [
-          "Cook all the rice. Spread half on a tray to cool quickly and refrigerate within an hour for Tuesday.",
+          "Cook all the rice. Spread about 4 cups on a tray to cool quickly and refrigerate within an hour for Tuesday.",
           "Food processor: blend the flesh of 1 mango with the coconut milk until smooth. Dice the other mango.",
           "Cook the paste in the oil for 4–5 minutes. Add the chicken and spices for 3–4 minutes, then the tomato paste for 1 minute.",
           "Add the capsicum and the mango sauce. Simmer uncovered for 15 minutes, until the chicken is cooked and the sauce thickens.",
@@ -641,7 +652,7 @@ var WEEKS = [
           "Salad of leaves, cucumber and tomato"
         ],
         method: [
-          "Reheat the thawed bolognese in a pot until it bubbles and is piping hot.",
+          "Reheat the thawed bolognese in a pot with a splash of water until it bubbles and is piping hot.",
           "Serve over 300 g wholemeal spaghetti with parmesan, and a salad of leaves, cucumber and tomato."
         ] }
     ]
@@ -653,5 +664,5 @@ window.WEEKS = WEEKS;
 
 // What's in the freezer and when to use it.
 window.FREEZER = [
-  { what: '1 × bolognese, half the Week 2 double batch', made: 'Week 2 Sunday prep', use: 'Week 3 Saturday', thaw: 'Move it to the fridge on Friday morning of Week 3 so it thaws in time.' }
+  { what: '1 × hidden veggie bolognese, half the Week 2 double batch', made: 'Week 2 Sunday prep', use: 'Week 3 Saturday', thaw: 'Move it to the fridge on Friday morning of Week 3 so it thaws in time.' }
 ];
